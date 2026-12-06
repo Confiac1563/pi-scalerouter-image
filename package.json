@@ -1,10 +1,14 @@
 {
   "name": "pi-scalerouter-image",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Image generation extension for pi, backed by ScaleRouter",
   "type": "module",
   "license": "MIT",
-  "keywords": ["pi-package", "image-generation", "scalerouter"],
+  "keywords": [
+    "pi-package",
+    "image-generation",
+    "scalerouter"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/Confiac1563/pi-scalerouter-image"
