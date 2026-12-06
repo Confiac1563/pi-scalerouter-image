@@ -6,10 +6,16 @@ It registers one tool (`image_generate`) and one slash command (`/image-gen`). F
 
 ## Setup
 
-Install the extension by copying `scalerouter-image.ts` into your pi extensions folder (default: `~/.pi/agent/extensions/`), then install `sharp` in that same folder:
+Install as a pi package:
 
 ```bash
-npm install sharp
+pi install git:github.com/Confiac1563/pi-scalerouter-image
+```
+
+Or from npm (once published):
+
+```bash
+pi install npm:pi-scalerouter-image
 ```
 
 Export your ScaleRouter key before starting pi:

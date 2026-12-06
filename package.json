@@ -1,10 +1,19 @@
 {
   "name": "pi-scalerouter-image",
   "version": "0.1.0",
-  "description": "Image generation extension for pi — backed by ScaleRouter",
+  "description": "Image generation extension for pi, backed by ScaleRouter",
   "type": "module",
   "license": "MIT",
+  "keywords": ["pi-package", "image-generation", "scalerouter"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Confiac1563/pi-scalerouter-image"
+  },
   "dependencies": {
     "sharp": "^0.35.6"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
   }
 }
