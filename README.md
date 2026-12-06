@@ -33,9 +33,9 @@ Or run `/image-gen` in the chat to get a wizard that walks through model, prompt
 |-------|----------|-------|
 | `flux-1-dev` | English only | 1024×1024 |
 | `gpt-image-2.5` | Vietnamese / English | 1254×1254, 1024×1536, 1536×1024, 1448×1086, 1672×941 |
-| `qwen-image-2-1` | Vietnamese / English | 512² to 1280×704 |
-| `z-image-turbo` | Vietnamese / English | 1024×1024, 1280×720 |
-| `krea-2` | Vietnamese / English | 512² to 2048×2048 |
+| `qwen-image-2-1` | Vietnamese / English | 512x512 to 1280x704 |
+| `z-image-turbo` | Vietnamese / English | 1024x1024, 1280x720 |
+| `krea-2` | Vietnamese / English | 512x512 to 2048x2048 |
 
 Reference images are supported for `gpt-image-2.5` and `qwen-image-2-1` (up to 10).
 
