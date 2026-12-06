@@ -4,7 +4,7 @@ A [pi](https://github.com/earendil-works/pi-coding-agent) extension that adds im
 
 It registers one tool (`image_generate`) and one slash command (`/image-gen`). Files are downloaded from ScaleRouter's WebP URLs, converted with `sharp` to the format you pick, and saved to a folder of your choice.
 
-![Demo: a black cat leaping across a Japanese rooftop at dusk, generated with gpt-image-2.5](docs/demo-sm.webp)
+![pi-scalerouter-image banner: chat window with image result, Save and Open buttons](docs/demo-sm.webp)
 
 ## Setup
 
