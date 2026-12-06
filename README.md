@@ -51,4 +51,4 @@ Reference images are supported for `gpt-image-2.5` and `qwen-image-2-1` (up to 1
 
 ## License
 
-MIT
+[MIT](LICENSE)
